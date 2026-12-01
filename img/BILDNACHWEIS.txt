@@ -1,0 +1,16 @@
+Alle Fotos: Unsplash (https://unsplash.com/license), Suche mit Filter „Free“ am 01.12.2026, nicht gesponsert gelistet.
+Vor Veröffentlichung jede Fotoseite einzeln prüfen (kein Unsplash+). Quelle jeweils https://images.unsplash.com/photo-<ID>
+hero.jpg           1773578978637-c9771e7a9913  Clay Banks          (helles Wohn-/Esszimmer, Eichendielen)
+supply.jpg         1783791995743-cf144ee771f1  antonio massara     (rotbraunes Fischgrät, Nahaufnahme)
+install.jpg        1769736436809-eab3de70b175  Sayless studios     (Wohnzimmer, helles Fischgrät)
+finish.jpg         1786020843199-9f86e68d4bb7  Madalozzo           (glänzendes Fischgrät)
+residential.jpg    1697462247834-7d55761daea3  Clay Banks          (Wohn-/Essbereich, helle Dielen)
+commercial.jpg     1783125127015-bf513362480b  Salvo Media LLC     (großer Raum, Holzboden, Bar)
+g-open.jpg         1783125127010-04a506ad3c12  Salvo Media LLC     (leerer moderner Raum, Eiche)
+g-parquet.jpg      1598718544285-7180f670198b  Julia (@beazy)      (Wohnzimmer, Parkett)
+g-chevron.jpg      1778804796478-f669c5f79492  Pete Alexopoulos    (Fischgrät hell/dunkel)
+g-herringbone.jpg  1770982726897-5e85ad0601c3  Mariia Stepanova    (Fischgrät Nahaufnahme)
+g-bedroom.jpg      1760706167627-2c5e98b47a0b  Jisu Han            (Schlafzimmer, Eiche)
+Hinweis: Stockfotos, keine Arbeiten der Firma. Für die echte Seite durch deren Instagram-Fotos ersetzen (mit Zustimmung).
+Texte: aus öffentlichen Angaben (Instagram-Bio, Branchenverzeichnisse) neu formuliert; Originalseite war wegen abgelaufenem Zertifikat nicht abrufbar.
+Schrift: Barlow Condensed / Inter (SIL OFL), lokal in fonts/.
